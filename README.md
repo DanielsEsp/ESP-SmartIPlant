@@ -8,6 +8,9 @@ Sur le smartphone il sera possible de sélectionner le mode Auto ON ou OFF qui i
 
 Le système est composé d'un ESP32, Oled SH1106, clavier touch type TTP223, sensor type Sol moisure capacitive et d'une mini pompe bruchless. L'option photo est assurée par un ESP32-CAM qui envoie une photo à chaque redémarrage et se met en mode deep sleep après l'envoi de la photo au Bot Télégram. L'ordre de prise photo demandé depuis le smartphone et exécuté par l'ESP32 système qui en voir un ordre de réveil à l'ESP32-CAM sur un broche RCT Wackup. Donc l'ESP32-CAM sort du mode deep sleep uniquement pour l'envoi d'une photo puis retourne en deep sleep.
 
+<img width="2268" height="4032" alt="20260801_175524" src="https://github.com/user-attachments/assets/aeed209c-40d8-4ab7-90d8-49561630eb52" />
+
+
 
 
 
