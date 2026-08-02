@@ -12,6 +12,10 @@ Le système est composé d'un ESP32, Oled SH1106, clavier touch type TTP223, sen
 
 La partie ESP32-CAM est totalement inspirée du formidable site Random Nerd Tutorials.
 https://randomnerdtutorials.com/esp32-cam-pir-motion-detector-photo-capture/
+et
+https://randomnerdtutorials.com/telegram-esp32-cam-photo-arduino/
+.
+
 
 
 
