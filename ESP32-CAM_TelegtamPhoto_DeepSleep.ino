@@ -12,12 +12,12 @@
 #include <ArduinoJson.h>
 #include "driver/rtc_io.h"
 
-const char* ssid = "Bbox-E295749E-2,4GHz";
-const char* password = "Mb&2427242711";
+const char* ssid = "SSID";
+const char* password = "PASSE";
 
-String BOTtoken = "8768236357:AAErujIVHDTdBwGHcT0utvI-D1MuDVlZT6o";  // your Bot Token (Get from Botfather)
+String BOTtoken = "TOKEN";  
 
-String CHAT_ID = "1406207106";
+String CHAT_ID = "ID";
 
 bool sendPhoto = false;
 String text;
