@@ -1,21 +1,14 @@
 
-
-
-
-//        Bot name : EspSmartIPlant
-//        User name: espsmartplant_bot à utiliser pour premier accès
-//        IDBot    : 1406207106
-//        API token: 8768236357:AAErujIVHDTdBwGHcT0utvI-D1MuDVlZT6o
-//                   
+              
 
        
 #include <WiFi.h>
 #include <WiFiClientSecure.h>
-          const char* ssid = "Bbox-E295749E-2,4GHz";
-          const char* password = "Mb&2427242711";
+          const char* ssid = "SSID";
+          const char* password = "PASS";
 #include <UniversalTelegramBot.h> 
-#define   BOTtoken "8768236357:AAErujIVHDTdBwGHcT0utvI-D1MuDVlZT6o"
-#define   CHAT_ID "1406207106"
+#define   BOTtoken "TOKEN"
+#define   CHAT_ID "ID"
           WiFiClientSecure client;
           UniversalTelegramBot bot(BOTtoken, client);
           int botRequestDelay = 5000;
@@ -78,8 +71,7 @@ void handleNewMessages(int numNewMessages) {
               bot.sendMessage(chat_id, "Unauthorized user", "");
               continue;
              }
-    
-           // Print the received message
+
            String text = bot.messages[i].text;
            Serial.println(text);
            String from_name = bot.messages[i].from_name;
