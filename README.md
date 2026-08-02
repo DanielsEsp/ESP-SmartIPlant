@@ -7,3 +7,4 @@ La commande se fait en local avec 3 commandes par clavier type touch, à savoir 
 Sur le smartphone il sera possible de sélectionner le mode Auto ON ou OFF qui indiquera en retour la prise en compte de la commande et affichera le niveau de la réserve. Une notification sera aussi envoyée à chaque mise en route de la pompe d'arrosage. De plus sur la smartphone il y à la possibilité de demander une photo pour vérifier l'état des plantes a entretenir.
 
 
+
